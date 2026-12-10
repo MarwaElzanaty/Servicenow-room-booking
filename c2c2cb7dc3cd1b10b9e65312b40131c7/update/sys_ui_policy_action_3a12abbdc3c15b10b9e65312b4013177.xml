@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>false</disabled>
+        <field>cancellation_reason</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 05:24:13</sys_created_on>
+        <sys_id>3a12abbdc3c15b10b9e65312b4013177</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>cancellation_reason</sys_name>
+        <sys_package display_value="Room Booking" source="x_2340097_room_b_0">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Room Booking">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_scope>
+        <sys_update_name>sys_ui_policy_action_3a12abbdc3c15b10b9e65312b4013177</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 05:24:13</sys_updated_on>
+        <table>x_2340097_room_b_0_room_booking</table>
+        <ui_policy display_value="mandatory to write a reason">e7806ff9c3c15b10b9e65312b40131e0</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=3a12abbdc3c15b10b9e65312b4013177"/>
+</record_update>

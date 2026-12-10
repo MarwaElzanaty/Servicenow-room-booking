@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e11adbbdc3815b10b9e65312b40131ad" label="Meeting Room" max_length="40" name="x_2340097_room_b_0_meeting_room" type="collection">
+        <element label="Active" max_length="255" name="active" type="boolean"/>
+        <element label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <element display="true" label="Name" max_length="40" name="name" type="string"/>
+        <element label="Location" max_length="40" name="location" type="string"/>
+    </element>
+</database>

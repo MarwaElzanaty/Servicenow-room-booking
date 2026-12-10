@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 03:24:17</sys_created_on>
+        <sys_id>70d64775c3015b10b9e65312b40131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2340097_room_b_0_room_booking.x_2340097_room_b_0.user</sys_name>
+        <sys_package display_value="Room Booking" source="x_2340097_room_b_0">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Room Booking">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_scope>
+        <sys_security_acl display_value="x_2340097_room_b_0_room_booking">a8d60775c3015b10b9e65312b40131e4</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_70d64775c3015b10b9e65312b40131ce</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 03:24:17</sys_updated_on>
+        <sys_user_role display_value="x_2340097_room_b_0.user" name="x_2340097_room_b_0.user">d6c2cb7dc3cd1b10b9e65312b40131e4</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Room Booking">c2c2cb7dc3cd1b10b9e65312b40131c7</application>
+        <file_path/>
+        <instance_id>1e5adfa4eb0ddfd8e483f459bad0cdf9</instance_id>
+        <instance_name>dev507692</instance_name>
+        <merge_base/>
+        <name>sys_security_acl_role_70d64775c3015b10b9e65312b40131ce</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 03:24:17</sys_created_on><sys_id>70d64775c3015b10b9e65312b40131ce</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2340097_room_b_0_room_booking.x_2340097_room_b_0.user</sys_name><sys_package display_value="Room Booking" source="x_2340097_room_b_0">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_package><sys_policy/><sys_scope display_value="Room Booking">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_scope><sys_security_acl display_value="x_2340097_room_b_0_room_booking">a8d60775c3015b10b9e65312b40131e4</sys_security_acl><sys_update_name>sys_security_acl_role_70d64775c3015b10b9e65312b40131ce</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 03:24:17</sys_updated_on><sys_user_role display_value="x_2340097_room_b_0.user" name="x_2340097_room_b_0.user">d6c2cb7dc3cd1b10b9e65312b40131e4</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1680045850</payload_hash>
+        <record_name>x_2340097_room_b_0_room_booking.x_2340097_room_b_0.user</record_name>
+        <reverted_from/>
+        <source>42c2cb7dc3cd1b10b9e65312b40131d0</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 03:24:17</sys_created_on>
+        <sys_id>f8d64775c3015b10b9e65312b40131fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a25dfaf3cd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 03:24:17</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>b8d6477544015b10eab2760dffb875fb</update_guid>
+        <update_guid_history>b8d6477544015b10eab2760dffb875fb:-1680045850</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_2340097_room_b_0_room_booking.x_2340097_room_b_0.user">d869937dc3815b10b9e65312b4013174</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 04:45:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>352c35ea2f6e4ebc8b9f0b6e20389710</sys_id>
+        <sys_metadata>70d64775c3015b10b9e65312b40131ce</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2340097_room_b_0_room_booking.x_2340097_room_b_0.user</sys_name>
+        <sys_package display_value="Room Booking" source="x_2340097_room_b_0">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_package>
+        <sys_parent display_value="">a8d60775c3015b10b9e65312b40131e4</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Room Booking">c2c2cb7dc3cd1b10b9e65312b40131c7</sys_scope>
+        <sys_scope_delete display_value="">04953d3f3f2442a0805a913694ffe440</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_70d64775c3015b10b9e65312b40131ce</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_70d64775c3015b10b9e65312b40131ce">f8d64775c3015b10b9e65312b40131fc</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 04:45:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

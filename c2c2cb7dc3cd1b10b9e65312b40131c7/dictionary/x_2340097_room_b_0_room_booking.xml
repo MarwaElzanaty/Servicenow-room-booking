@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d59a1ffdc3815b10b9e65312b4013131" label="Room Booking" max_length="40" name="x_2340097_room_b_0_room_booking" type="collection">
+        <element label="End Time" max_length="40" name="end_time" type="glide_date_time"/>
+        <element label="Cancellation Reason" max_length="40" name="cancellation_reason" type="string"/>
+        <element label="Room" max_length="32" name="room" reference="x_2340097_room_b_0_meeting_room" type="reference"/>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="Start Time" max_length="40" name="start_time" type="glide_date_time"/>
+        <element choice="3" default="pending" display="true" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="2" value="pending"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="0" value="cancelled"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="confirmed"/>
+            </choice>
+        </element>
+        <element label="Purpose" max_length="40" name="purpose" type="string"/>
+        <index name="index">
+            <element name="requested_by"/>
+        </index>
+        <index name="index2">
+            <element name="room"/>
+        </index>
+    </element>
+</database>
